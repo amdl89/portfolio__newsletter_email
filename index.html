@@ -1,5 +1,7 @@
 <!DOCTYPE html>
-<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml"
+  xmlns:o="urn:schemas-microsoft-com:office:office">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
@@ -8,7 +10,7 @@
   <meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no">
   <meta name="color-scheme" content="light dark">
   <meta name="supported-color-schemes" content="light dark">
-  <title>Basic Email Template</title>
+  <title>MiMOKO Newsletter</title>
 
   <!--[if gte mso 9]>
   <xml>
@@ -26,166 +28,623 @@
   <![endif]-->
 
   <style>
-    :root{color-scheme:light dark;supported-color-schemes:light dark;}
-
-    html,body{margin:0 auto!important;padding:0!important;height:100%!important;width:100%!important;}
-    *{-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%;}
-    div[style*="margin: 16px 0"]{margin:0!important;}
-    #MessageViewBody,#MessageWebViewDiv{width:100%!important;}
-
-    table,td{mso-table-lspace:0pt!important;mso-table-rspace:0pt!important;}
-    table{border-spacing:0!important;border-collapse:collapse!important;table-layout:fixed!important;margin:0 auto!important;}
-    img{-ms-interpolation-mode:bicubic;}
-    a{text-decoration:none;}
-    a[x-apple-data-detectors],.unstyle-auto-detected-links a,.aBn{
-      border-bottom:0!important;cursor:default!important;color:inherit!important;text-decoration:none!important;
-      font-size:inherit!important;font-family:inherit!important;font-weight:inherit!important;line-height:inherit!important;
+    :root {
+      color-scheme: light dark;
+      supported-color-schemes: light dark;
     }
-    .im{color:inherit!important;}
-    .a6S{display:none!important;opacity:0.01!important;}
-    img.g-img+div{display:none!important;}
+
+    html,
+    body {
+      margin: 0 auto !important;
+      padding: 0 !important;
+      height: 100% !important;
+      width: 100% !important;
+    }
+
+    * {
+      -ms-text-size-adjust: 100%;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    div[style*="margin: 16px 0"] {
+      margin: 0 !important;
+    }
+
+    #MessageViewBody,
+    #MessageWebViewDiv {
+      width: 100% !important;
+    }
+
+    table,
+    td {
+      mso-table-lspace: 0pt !important;
+      mso-table-rspace: 0pt !important;
+    }
+
+    table {
+      border-spacing: 0 !important;
+      border-collapse: collapse !important;
+      table-layout: fixed !important;
+      margin: 0 auto !important;
+    }
+
+    img {
+      -ms-interpolation-mode: bicubic;
+    }
+
+    a {
+      text-decoration: none;
+      color: #444444
+    }
+
+    a:hover {
+      color: #666666
+    }
+
+    .brown-link-hover:hover {
+      color: #aca29c !important
+    }
+
+    .white-link-hover:hover {
+      color: #ffffff !important
+    }
+
+    a[x-apple-data-detectors],
+    .unstyle-auto-detected-links a,
+    .aBn {
+      border-bottom: 0 !important;
+      cursor: default !important;
+      color: inherit !important;
+      text-decoration: none !important;
+      font-size: inherit !important;
+      font-family: inherit !important;
+      font-weight: inherit !important;
+      line-height: inherit !important;
+    }
+
+    .im {
+      color: inherit !important;
+    }
+
+    .a6S {
+      display: none !important;
+      opacity: 0.01 !important;
+    }
+
+    img.g-img+div {
+      display: none !important;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    p {
+      margin: 0 !important;
+    }
+
+    .button:hover {
+      background-color: #D79FA4 !important;
+    }
 
     /* Gmail iOS right-gutter fixes */
-    @media only screen and (min-device-width:320px) and (max-device-width:374px){u~div .email-container{min-width:320px!important;}}
-    @media only screen and (min-device-width:375px) and (max-device-width:413px){u~div .email-container{min-width:375px!important;}}
-    @media only screen and (min-device-width:414px){u~div .email-container{min-width:414px!important;}}
-
-    /* Hover */
-    .button-td,.button-a{transition:all 100ms ease-in;}
-    .button-td-primary:hover,.button-a-primary:hover{background:#555555!important;border-color:#555555!important;}
-
-
-
-
-    /* Dark mode */
-    @media (prefers-color-scheme: dark){
-      body{background:#1a1a1a!important;}
-      .email-bg{background:#1a1a1a!important;}
-      .darkmode-bg{background:#2a2a2a!important;}
-      h1,h2,h3,p,li,.darkmode-text,.email-container a:not([class]){color:#f5f5f5!important;}
-      .footer{color:#cccccc!important;}
-      .footer a{color:#60a5fa!important;}
-      .header-light-bg{background:#333333!important;}
-      td.button-td-primary,td.button-td-primary a{
-        background:#ffffff!important;border-color:#ffffff!important;color:#222222!important;
-      }
-      td.button-td-primary:hover,td.button-td-primary a:hover{
-        background:#cccccc!important;border-color:#cccccc!important;
+    @media only screen and (min-device-width:320px) and (max-device-width:374px) {
+      u~div .email-container {
+        min-width: 320px !important;
       }
     }
-    </style>
+
+    @media only screen and (min-device-width:375px) and (max-device-width:413px) {
+      u~div .email-container {
+        min-width: 375px !important;
+      }
+    }
+
+    @media only screen and (min-device-width:414px) {
+      u~div .email-container {
+        min-width: 414px !important;
+      }
+    }
+
+    /* Mobile responsive styles */
+    @media screen and (max-width: 475px) {
+      .stack-column {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        direction: ltr !important;
+      }
+
+      .stack-column img {
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+
+      .stack-column {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        padding-bottom: 20px !important;
+      }
+
+      .stack-column:last-child {
+        padding-bottom: 0 !important;
+      }
+    }
+  </style>
 </head>
-<body width="100%" style="padding: 0 !important; background-color: #f4f4f4;" class="email-bg">
-    <center role="article" aria-roledescription="email" lang="en" style="width:100%;background-color:#f4f4f4;" class="email-bg">
-        <!-- Hidden Preheader -->
-        <div style="max-height:0;overflow:hidden;mso-hide:all;" aria-hidden="true">
-            Thanks for subscribing — here’s what’s new, plus tips and resources inside.
-        </div>
-        <!-- Preview Text Spacing Hack -->
-        <div style="display:none;font-size:1px;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;mso-hide:all;font-family:sans-serif;">
-            &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
-        </div>
-            <!-- Container -->
-        <div style="max-width:600px;margin:0 auto;" class="email-container">
-            <!--[if mso]>
+
+<body width="100%"
+  style="padding: 0 !important; background-color: #EBEBEB !important; color: #444444; font-family:Arial,sans-serif">
+  <center role="article" aria-roledescription="email" lang="en" style="width:100%;">
+    <!-- Hidden Preheader -->
+    <div style="max-height:0;overflow:hidden;mso-hide:all;" aria-hidden="true">
+      Welcome to Our Community — here’s what’s new, plus tips and resources inside.
+    </div>
+
+    <!-- Preview Text Spacing Hack -->
+    <div
+      style="display:none;font-size:1px;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;mso-hide:all;font-family:sans-serif;">
+      &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+    </div>
+
+    <!-- Container -->
+    <div style="max-width:600px;margin:0 auto; background-color:#F9F9F9 !important; box-shadow: 3px 0 3px -3px #CCCCCC, -3px 0 3px -3px #CCCCCC;">
+      <!--[if mso]>
             <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="600" align="center">
                 <tr>
                     <td>
             <![endif]-->
-  
-            <!-- Header -->
-        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#dbeafe;" class="header-light-bg">
-            <tr>
-            <td style="padding:20px;text-align:center;">
-                <img src="https://placehold.co/150x50/1e40af/dbeafe?text=Your+Logo" width="150" height="50" alt="Company Logo"
-                    style="height:auto;background:#dddddd;font-family:sans-serif;font-size:15px;line-height:15px;color:#555555;">
-            </td>
-            </tr>
-        </table>
 
-        <!-- Hero -->
+      <!-- Header -->
       <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
         <tr>
-          <td style="background-color:#ffffff;" class="darkmode-bg">
-            <img src="https://placehold.co/600x300/10b981/white?text=Hero+Image" width="600" height="" alt="Hero Image"
-                 class="g-img"
-                 style="width:100%;max-width:600px;height:auto;display:block;background:#dddddd;font-family:sans-serif;font-size:15px;line-height:15px;color:#555555;margin:auto;">
+          <td style="padding:20px 40px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+              <tr>
+                <td valign="middle" width="50%" style="text-align:left;" align="left">
+                  <strong>MiMOKO</strong>
+                </td>
+                <td valign="middle" width="50%" style="text-align:right;" align="right">
+                  <em>
+                    June newsletter
+                  </em>
+                </td>
+              </tr>
+            </table>
           </td>
         </tr>
       </table>
 
-      <!-- Main Content -->
-    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#ffffff;" class="darkmode-bg">
+      <!-- Hero -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
         <tr>
-            <td style="padding:40px 30px;">
-                <h1 style="margin:0 0 20px 0;font-family:Arial,sans-serif;font-size:28px;line-height:32px;color:#333333;font-weight:bold;" class="darkmode-text">
-                    Welcome to Our Newsletter!
-                </h1>
-                <p style="margin:0 0 20px 0;font-family:Arial,sans-serif;font-size:16px;line-height:24px;color:#666666;" class="darkmode-text">
-                    Thank you for subscribing to our newsletter. We're excited to share the latest updates, tips, and exclusive content with you.
-                </p>
-                  <!-- Two Columns -->
-                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="padding:30px 0;">
-                    <tr>
-                        <td valign="top" width="50%" style="padding-right:15px;">
-                            <img src="https://placehold.co/270x180/f59e0b/white?text=Feature+1" width="270" height="" alt="Feature 1"
-                                 style="width:100%;max-width:270px;height:auto;margin-bottom:15px;background:#dddddd;">
-                            <h3 style="margin:0 0 10px 0;font-family:Arial,sans-serif;font-size:18px;color:#333333;" class="darkmode-text">Feature One</h3>
-                            <p style="margin:0;font-family:Arial,sans-serif;font-size:14px;line-height:20px;color:#666666;" class="darkmode-text">
-                              Discover amazing features that will enhance your experience and productivity.
-                            </p>
-                        </td>
-                        <td valign="top" width="50%" style="padding-left:15px;">
-                            <img src="https://placehold.co/270x180/ef4444/white?text=Feature+2" width="270" height="" alt="Feature 2"
-                                 style="width:100%;max-width:270px;height:auto;margin-bottom:15px;background:#dddddd;">
-                            <h3 style="margin:0 0 10px 0;font-family:Arial,sans-serif;font-size:18px;color:#333333;" class="darkmode-text">Feature Two</h3>
-                            <p style="margin:0;font-family:Arial,sans-serif;font-size:14px;line-height:20px;color:#666666;" class="darkmode-text">
-                              Learn about our latest innovations and how they can benefit you.
-                            </p>
-                        </td>
-                    </tr>
-                </table>
-
-                <!-- Button : BEGIN -->
-            <table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin:auto;">
-                <tr>
-                  <td class="button-td button-td-primary" style="border-radius:4px; background:#2563eb;">
-                    <a class="button-a button-a-primary" href="#"
-                       style="background:#2563eb; border:1px solid #2563eb; font-family:sans-serif; font-size:15px; line-height:15px; text-decoration:none; padding:13px 17px; color:#ffffff; display:block; border-radius:4px;">
-                      Primary Button
-                    </a>
-                  </td>
-                </tr>
-              </table>
-              <!-- Button : END -->
-            </td>
+          <td style="padding: 0 20px 20px">
+            <img src="/image-1.png" width="600" height="" alt="Hero Image" class="g-img"
+              style="width:100%;max-width:600px;height:auto;display:block;background:#FEFEFE;font-family:sans-serif;font-size:15px;line-height:15px;color:#555555;margin:auto;">
+          </td>
         </tr>
-    </table>
+      </table>
 
-    <!-- Footer -->
-    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#333333;" class="footer">
+      <!-- Hello -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
         <tr>
-          <td style="padding:30px;text-align:center;">
+          <td style="padding: 0 40px 20px;">
+            <h2 style="padding:0 0 20px 0;font-size:28px;line-height:32px;font-weight:bold;">
+              hello
+            </h2>
+
+            <p style="padding:0 0 20px 0;font-size:14px;line-height:22px; text-align: justify;">
+              And welcome to the first of all our wonderful newsletters and posts from the <strong>MiMOKO</strong> studio. They are
+              designed to offer inspiration but also helpful hints to show above else how to use our products. And they
+              aren't selling! They are useful, helpful, packable, sustainable—in any order of the day.
+            </p>
+
+            <p style="padding:0 0 20px 0;font-size:14px;line-height:22px;">
+              I hope you enjoy them!
+            </p>
+
+            <p style="padding: 0;font-size:14px;line-height:22px;">
+              <em>- Monique</em>
+            </p>
+          </td>
+        </tr>
+      </table>
+
+      <!-- Hero 2 -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding: 0 40px 20px">
+            <img src="/image-2.png" width="600" height="" alt="Hero Image 2" class="g-img"
+              style="width:100%;max-width:600px;height:auto;display:block;background:#FEFEFE;font-family:sans-serif;font-size:15px;line-height:15px;color:#555555;margin:auto;">
+          </td>
+        </tr>
+      </table>
+
+      <!-- First, a little update -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding: 0 40px 20px;">
+            <h2 style="padding:0 0 20px 0;font-size:28px;line-height:32px;font-weight:bold;">
+              first, a little update
+            </h2>
+
+            <p style="padding: 0 0 20px 0;font-size:14px;line-height:22px; text-align: justify;">
+              The last month saw the launch of our second in-store at the Kindred Collective. It's been a surreal and
+              tough past few months learning to navigate through the pandemic and I wanted to say thank you for
+              supporting the new launch in the midst of it all! If you haven't checked out the <a href="#"
+                 style="text-decoration: underline; color: #928984" class="brown-link-hover"><strong>Kindered
+                Collection lookbook</strong></a> yet, make sure to take a peek and get inspired. The shop has now been restocked
+              for your perusing pleasure.
+            </p>
+
+            <p style="padding: 0 0 20px 0;font-size:14px;line-height:22px; text-align: justify;">
+              Our current project is the development of Orbital vases - a unique circular wall hanging vase designed for
+              framing dried flowers, foliage or branches. I hose to have these finished and ready for production by
+              July, so stay posted for next month's email
+            </p>
+
+            <p style="padding: 0;font-size:14px;line-height:22px; text-align: justify;">
+              MiMOKO has a new brick and mortar retailer on boarrd by the name of Shelf. Located in the heart of
+              Steveston, a quaint fishing village south of Vancouve. Shelf (originally an online shop) was lovingly
+              bought into fruition by Kelly Horner. The outcome? Quite possible the cutest little boutique I've visited!
+              A thoughtfully curated selection of gifts with a big focus on ceramics. I love the painted interiors!
+              Visit <a href="#"  style="text-decoration: underline; color: #928984;"
+                class="brown-link-hover"><strong>Shelf</strong></a> for more details.
+            </p>
+          </td>
+        </tr>
+      </table>
+
+      <!-- Store images -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding:0 40px 20px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+              <tr>
+                <td valign="middle" width="50%" class="stack-column" style="text-align:left; padding-right: 15px;" align="left">
+                  <img src="/image-3.1.png" width="600" height="" alt="Store Image 1" class="g-img"
+                    style="width:100%;max-width:600px;height:auto;display:block;background:#FEFEFE;font-family:sans-serif;font-size:15px;line-height:15px;color:#555555;margin:auto;">
+                </td>
+
+                <td valign="middle" width="50%" class="stack-column" style="text-align:right; padding-left: 15px;" align="right">
+                  <img src="/image-3.2.png" width="600" height="" alt="Store Image 2" class="g-img"
+                    style="width:100%;max-width:600px;height:auto;display:block;background:#FEFEFE;font-family:sans-serif;font-size:15px;line-height:15px;color:#555555;margin:auto;">
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+
+      <!-- Store images caption -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding: 0 40px 20px;">
+            <p style="padding: 0;font-size:12px;line-height:16px; color: #555555;">
+            <strong>Shelf</strong>, 3480 Moncton Street, Steveston
+            </p>
+          </td>
+        </tr>
+      </table>
+
+      <!-- Horizontal rule -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding: 0 40px 20px;">
+            <hr style="border: 0.5px solid #d6cdc7;"/>
+          </td>
+        </tr>
+      </table>
+
+      <!-- What's new in store -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding: 0 40px 20px;">
+            <h2 style="padding:0 0 20px 0;font-size:28px;line-height:32px;font-weight:bold;">
+              what's new in store
+            </h2>
+
+            <p style="padding:0 0 20px 0;font-size:14px;line-height:22px; text-align: justify;">
+              Spring is well and truly here, time to get planting! New planters and self watering planters in stock now
+            </p>
+
+            <p style="padding:0 0 20px 0;font-size:14px;line-height:22px;">
+              A great Father's day gift for your plant loving dad
+            </p>
+          </td>
+        </tr>
+      </table>
+
+       <!-- New plant images -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding:0 40px 20px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+              <tr>
+                <td valign="middle" width="50%" class="stack-column" style="text-align:center; padding-right: 15px;" align="center">
+                  <img src="/image-4.png" width="600" height="" alt="New Planter Image 1" class="g-img"
+                    style="width:100%;max-width:600px;height:auto;display:block;background:#FEFEFE;font-family:sans-serif;font-size:15px;line-height:15px;color:#555555;margin:auto;">
+
+                  <p style="padding: 10px 0 0 0;font-size:12px;line-height:16px; color: #555555;">
+                    <em style="text-decoration: underline;">Zigzag self watering planter</em>
+                  </p>
+                </td>
+
+                <td valign="middle" width="50%" class="stack-column" style="text-align:center; padding-left: 15px;" align="center">
+                  <img src="/image-5.png" width="600" height="" alt="New Planter Image 2" class="g-img"
+                    style="width:100%;max-width:600px;height:auto;display:block;background:#FEFEFE;font-family:sans-serif;font-size:15px;line-height:15px;color:#555555;margin:auto;">
+
+                  <p style="padding: 10px 0 0 0;font-size:12px;line-height:16px; color: #555555;">
+                    <em style="text-decoration: underline;">Chalice planter</em>
+                  </p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding:0 40px 20px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+              <tr>
+                <td valign="middle" width="50%" style="text-align:center;" align="center">
+                  <img src="/image-6.png" width="600" height="" alt="New Planter Image 3" class="g-img"
+                    style="width:100%;max-width:600px;height:auto;display:block;background:#FEFEFE;font-family:sans-serif;font-size:15px;line-height:15px;color:#555555;margin:auto;">
+                  
+                  <p style="padding: 10px 0 0 0;font-size:12px;line-height:16px; color: #555555;">
+                    <em style="text-decoration: underline;">Ridge, Nook and Stant planters</em>
+                  </p>
+                  <p style="padding: 0;font-size:12px;line-height:16px; color: #555555;">
+                    <em>Back in stock!</em>
+                  </p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+
+      <!-- Visit shop button -->
+      <table align="center" role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin:auto;">
+        <tr>
+          <td class="button" style="border-radius:4px; background:#C88A90;">
+            <a class="button" href="#" 
+              style="background:#C88A90; border:1px solid #C88A90; font-family:sans-serif; font-size:15px; line-height:15px; text-decoration:none; padding:13px 17px; color:#ffffff; display:block; border-radius:4px;">
+              Visit Shop Now
+            </a>
+          </td>
+        </tr>
+      </table>
+
+       <!-- Horizontal rule -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding: 20px 40px;">
+            <hr style="border: 0.5px solid #d6cdc7;"/>
+          </td>
+        </tr>
+      </table>
+
+      <!-- Tips for tall vases  -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding: 0 40px 20px;">
+            <h2 style="padding:0 0 20px 0;font-size:28px;line-height:32px;font-weight:bold;">
+              tips for our tall vases
+            </h2>
+
+            <p style="padding:0 0 20px 0;font-size:14px;line-height:22px; text-align: justify;">
+              Our Kindered Collection tall vases are back in stock and perfect for displaying your favourite flora with dramatic effect.
+            </p>
+
+            <p style="padding:0 0 20px 0;font-size:14px;line-height:22px;">
+              Find out how you can get the most out of yours!
+            </p>
+          </td>
+        </tr>
+      </table>
+
+      <!-- Tall vase images -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding:0 40px 20px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+              <tr>
+                <td valign="middle" width="50%" class="stack-column" style="text-align:center; padding-right: 15px;" align="center">
+                  <img src="/image-7.png" width="600" height="" alt="Tall Vase Image 1" class="g-img"
+                    style="width:100%;max-width:600px;height:auto;display:block;background:#FEFEFE;font-family:sans-serif;font-size:15px;line-height:15px;color:#555555;margin:auto;">
+
+                  <p style="padding: 10px 0 0 0;font-size:12px;line-height:16px; color: #555555;">
+                    <em style="text-decoration: underline;">Zigzag tall vase</em>
+                  </p>
+                </td>
+
+                <td valign="middle" width="50%" class="stack-column" style="text-align:center; padding-left: 15px;" align="center">
+                  <img src="/image-8.png" width="600" height="" alt="Tall Vase Image 2" class="g-img"
+                    style="width:100%;max-width:600px;height:auto;display:block;background:#FEFEFE;font-family:sans-serif;font-size:15px;line-height:15px;color:#555555;margin:auto;">
+
+                  <p style="padding: 10px 0 0 0;font-size:12px;line-height:16px; color: #555555;">
+                    <em style="text-decoration: underline;">Spheric tall vase</em>
+                  </p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+
+      <!-- Tip 1  -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding: 20px 40px;">
+            <h2 style="padding:0 0 20px 0;font-size:28px;line-height:32px;font-weight:bold;">
+              1. diversity
+            </h2>
+
+            <p style="padding:0 0 20px 0;font-size:14px;line-height:22px; text-align: justify;">
+              Using an array of flowers, foliage and branches create arrangements that feel more relaxed and dynamic. Create reach textures by mixing it up!
+            </p>
+          </td>
+        </tr>
+      </table>
+
+      <!-- Tip 1 image -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding:0 60px 20px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+              <tr>
+                <td valign="middle" width="50%" style="text-align:center; padding-right: 15px;" align="center">
+                  <img src="/image-9.png" width="600" height="" alt="Tip 1 Image" class="g-img"
+                    style="width:100%;max-width:600px;height:auto;display:block;background:#FEFEFE;font-family:sans-serif;font-size:15px;line-height:15px;color:#555555;margin:auto;">
+                  
+                  <p style="padding: 10px 0 0 0;font-size:12px;line-height:16px; color: #555555;">
+                    <em>Conic Series</em>
+                  </p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+
+      <!-- Tip 2  -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding: 20px 40px;">
+            <h2 style="padding:0 0 20px 0;font-size:28px;line-height:32px;font-weight:bold;">
+              2. varying height + asymmetry
+            </h2>
+
+             <p style="padding:0 0 20px 0;font-size:14px;line-height:22px; text-align: justify;">
+              Play with the height of each stem so your eye can appreciate all the elements.
+            </p>
+
+            <p style="padding:0 0 20px 0;font-size:14px;line-height:22px; text-align: justify;">
+              Place tall branches and statement leaves towards the back, and shorter stems and florals in the middle to lower sections. 
+            </p>
+
+            <p style="padding:0 0 20px 0;font-size:14px;line-height:22px; text-align: justify;">
+              Create movement and flow by focusing on asymmetry. We love arrangements that feel natural, and keeping them asymmetric is a perfect way to achieve this.
+            </p>
+          </td>
+        </tr>
+      </table>
+
+      <!-- Tip 2 images -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding:0 40px 20px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+              <tr>
+                <td valign="middle" width="50%" class="stack-column" style="text-align:center; padding-right: 15px;" align="center">
+                  <img src="/image-10.png" width="600" height="" alt="Tip 2 Image 1" class="g-img"
+                    style="width:100%;max-width:600px;height:auto;display:block;background:#FEFEFE;font-family:sans-serif;font-size:15px;line-height:15px;color:#555555;margin:auto;">
+                </td>
+
+                <td valign="middle" width="50%" class="stack-column" style="text-align:center; padding-left: 15px;" align="center">
+                  <img src="/image-11.png" width="600" height="" alt="Tip 2 Image 2" class="g-img"
+                    style="width:100%;max-width:600px;height:auto;display:block;background:#FEFEFE;font-family:sans-serif;font-size:15px;line-height:15px;color:#555555;margin:auto;">
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+
+      <!-- Tip 3  -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding: 20px 40px;">
+            <h2 style="padding:0 0 20px 0;font-size:28px;line-height:32px;font-weight:bold;">
+              3. forage
+            </h2>
+
+             <p style="padding:0 0 20px 0;font-size:14px;line-height:22px; text-align: justify;">
+              To spice up store bought bunches, forage for wild stems in your neighbourhood. It's fun, easy and a free way to bring diversity to your bouquet! It's also a great way to learn more about what's growing in your local community.
+            </p>
+
+            <p style="padding:0 0 20px 0;font-size:14px;line-height:22px; text-align: justify;">
+              (We encourage respectful foraging in small quantities and only in public areas)
+            </p>
+
+            <p style="padding:0 0 20px 0;font-size:14px;line-height:22px; text-align: justify;">
+              See below for pieces we found a few weekends ago.
+            </p>
+          </td>
+        </tr>
+      </table>
+
+      <!-- Tip 3 images -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding:0 40px 20px;">
+            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+              <tr>
+                <td valign="middle" width="50%" class="stack-column" style="text-align:center; padding-right: 15px;" align="center">
+                  <img src="/image-12.png" width="600" height="" alt="Tip 3 Image 1" class="g-img"
+                    style="width:100%;max-width:600px;height:auto;display:block;background:#FEFEFE;font-family:sans-serif;font-size:15px;line-height:15px;color:#555555;margin:auto;">
+                </td>
+
+                <td valign="middle" width="50%" class="stack-column" style="text-align:center; padding-left: 15px;" align="center">
+                  <img src="/image-13.png" width="600" height="" alt="Tip 3 Image 2" class="g-img"
+                    style="width:100%;max-width:600px;height:auto;display:block;background:#FEFEFE;font-family:sans-serif;font-size:15px;line-height:15px;color:#555555;margin:auto;">
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+
+      <!-- Tip 3 caption -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+          <td style="padding: 0 40px 20px; text-align: center;" align="center">
+            <p style="padding: 0;font-size:12px;line-height:16px; color: #555555; text-align: center;">
+            <em>
+              From left to right: eucalyptus, iron plant, lupin, hosta, red thistle, captip (!), bluebell pod, columbine, plus some other annonymous weeds (only first three were purchased)
+            </em>
+            </p>
+          </td>
+        </tr>
+      </table>
+
+      <!-- Footer -->
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%"
+        style="background-color:#333333;">
+        <tr>
+          <td style="padding:20px;text-align:center;">
             <p style="margin:0 0 10px 0;font-family:Arial,sans-serif;font-size:12px;line-height:18px;color:#cccccc;">
               You're receiving this email because you subscribed to our newsletter.
             </p>
-            <p style="margin:0 0 10px 0;font-family:Arial,sans-s`erif;font-size:12px;line-height:18px;color:#cccccc;">
-              Company Name | 123 Main Street, City, State 12345
+
+            <br/>
+
+            <p style="margin:0 0 10px 0;font-family:Arial,sans-serif;font-size:12px;line-height:18px;color:#cccccc;">
+              MiMOKO | 326 West 5th Ave, Vancouver, Bc VSY3P1, Canada
             </p>
+
+            <br/>
+
             <p style="margin:0;font-family:Arial,sans-serif;font-size:12px;line-height:18px;">
-              <a href="#" style="color:#cccccc;text-decoration:underline;">Unsubscribe</a> |
-              <a href="#" style="color:#cccccc;text-decoration:underline;">Privacy Policy</a> |
-              <a href="#" style="color:#cccccc;text-decoration:underline;">Contact Us</a>
+              <a class="white-link-hover" href="#" style="color:#cccccc;text-decoration:underline;">Unsubscribe</a> |
+              <a class="white-link-hover" href="#" style="color:#cccccc;text-decoration:underline;">Privacy Policy</a> |
+              <a class="white-link-hover" href="#" style="color:#cccccc;text-decoration:underline;">Contact Us</a>
             </p>
           </td>
         </tr>
       </table>
 
-    <!--[if mso]>
+      <!--[if mso]>
         </td>
         </tr>
         </table>
     <![endif]-->
-    </center>
+  </center>
 </body>
+
 </html>
